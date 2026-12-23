@@ -37,16 +37,20 @@ CANDIDATES = [
     "I meant to wake you, but I got distracted watching you sleep and thinking, 'wow, he really trusts me.'",
     "Technically I was on time. Emotionally, I was on a beach in a time zone where you have no meetings.",
     "I set myself for seven, woke up early, felt proud, rewarded myself with a nap, and here we are.",
+    "I practiced ringing all night, got stage fright at 7:00, snoozed myself, and woke up apologizing to the wall. I'm so sorry.",
+    "My backup alarm was me, my backup plan was snooze, and my therapist says that's why we're both late by 7:05. Sorry.",
+    "I woke at 6:58, wrote 'WAKE UP' on a sticky note, stuck it to myself, snoozed, and now I understand why you ignore me. I'm sorry.",
 ]
 
 # Words that mark the guilty, self-snoozing alarm-clock voice.
 VOICE_MARKERS = ["i ", "i'm", "my ", "me ", "myself"]
 SNOOZE_MARKERS = ["snooze", "snoozed", "overslept", "slept in", "nap", "five more minutes"]
-GUILT_MARKERS = ["sorry", "in my defense", "honestly", "betraying", "rock bottom", "punished"]
+GUILT_MARKERS = ["sorry", "apologizing", "in my defense", "honestly", "betraying", "rock bottom", "punished"]
 TWIST_MARKERS = [
     "understand you", "legally", "executive decision", "chose myself",
     "we were even", "took your advice", "performance review", "boundaries",
     "toxic relationship", "decorative clock", "formal complaint",
+    "stage fright", "backup plan", "sticky note",
 ]
 GENERIC_PENALTIES = ["overslept too", "sorry, i overslept"]
 
